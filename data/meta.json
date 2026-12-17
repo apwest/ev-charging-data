@@ -2,15 +2,15 @@
   "generatedFrom": "EV Charging Data - EV Charging.csv",
   "vehicleId": "mache-2023",
   "counts": {
-    "sessions": 424,
-    "trips": 192,
+    "sessions": 425,
+    "trips": 193,
     "openTrips": 0,
     "milesMissingTrips": 1,
     "suspectTrips": 0
   },
   "dateRange": {
     "first": "2024-02-09",
-    "last": "2026-12-14"
+    "last": "2026-12-16"
   },
   "networks": [
     "Blink",
@@ -18,19 +18,19 @@
     "Electrify America"
   ],
   "totals": {
-    "energyKwh": 16997.1,
-    "costUsd": 1465,
-    "miles": 54100.1
+    "energyKwh": 17047.3,
+    "costUsd": 1475.54,
+    "miles": 54288.4
   },
-  "avgMiPerKwh": 3.317,
+  "avgMiPerKwh": 3.319,
   "weather": {
     "days": 994,
     "tripsFromWeather": 177,
     "tripsFromSheet": 0,
-    "tripsNoTemp": 15
+    "tripsNoTemp": 16
   },
   "validation": {
-    "tripsChecked": 192,
+    "tripsChecked": 193,
     "mismatches": [
       {
         "row": 400,

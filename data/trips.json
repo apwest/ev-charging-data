@@ -5242,5 +5242,31 @@
     "open": false,
     "milesMissing": false,
     "suspect": false
+  },
+  {
+    "id": "2026-12-16T07:21:43-05:00",
+    "vehicleId": "mache-2023",
+    "startTime": "2026-12-16T07:21:43-05:00",
+    "endTime": "2026-12-16T16:14:02-05:00",
+    "sessionIds": [
+      "2026-12-16T07:21:43-05:00"
+    ],
+    "sessionCount": 1,
+    "energyKwh": 50.2665,
+    "costUsd": 10.54,
+    "miles": 188.3,
+    "miPerKwh": 3.746,
+    "centsPerMile": 5.6,
+    "networks": [
+      "Blink"
+    ],
+    "avgTempF": null,
+    "minTempF": null,
+    "maxTempF": null,
+    "tempSource": null,
+    "isPaid": true,
+    "open": false,
+    "milesMissing": false,
+    "suspect": false
   }
 ]
