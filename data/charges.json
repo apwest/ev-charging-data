@@ -13838,5 +13838,28 @@
     "closesTrip": true,
     "milesMissing": false,
     "tripId": "2026-12-18T07:06:46-05:00"
+  },
+  {
+    "id": "2026-12-23T07:02:00-05:00",
+    "vehicleId": "mache-2023",
+    "date": "2026-12-23",
+    "network": "Blink",
+    "stationId": "BAE800232",
+    "power": {
+      "kw": 16.64,
+      "current": "AC"
+    },
+    "startTime": "2026-12-23T07:02:00-05:00",
+    "finishTime": "2026-12-23T14:18:53-05:00",
+    "durationSec": 22600,
+    "energyKwh": 59.339,
+    "costUsd": 12.36,
+    "miles": 185.8,
+    "socPercent": null,
+    "tempF": null,
+    "weatherF": null,
+    "closesTrip": true,
+    "milesMissing": false,
+    "tripId": "2026-12-23T07:02:00-05:00"
   }
 ]
