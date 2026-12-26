@@ -4696,17 +4696,16 @@
     "id": "2026-10-05T07:35:24-04:00",
     "vehicleId": "mache-2023",
     "startTime": "2026-10-05T07:35:24-04:00",
-    "endTime": "2026-10-05T17:17:10-04:00",
+    "endTime": "2026-10-05T09:50:24-04:00",
     "sessionIds": [
-      "2026-10-05T07:35:24-04:00",
-      "2026-10-05T12:26:11-04:00"
+      "2026-10-05T07:35:24-04:00"
     ],
-    "sessionCount": 2,
-    "energyKwh": 53.426,
-    "costUsd": 11.66,
+    "sessionCount": 1,
+    "energyKwh": 21.274,
+    "costUsd": 4.74,
     "miles": 207.7,
-    "miPerKwh": 3.888,
-    "centsPerMile": 5.61,
+    "miPerKwh": 9.763,
+    "centsPerMile": 2.28,
     "networks": [
       "Blink"
     ],
@@ -4717,28 +4716,29 @@
     "isPaid": true,
     "open": false,
     "milesMissing": false,
-    "suspect": false
+    "suspect": true
   },
   {
-    "id": "2026-10-07T07:25:01-04:00",
+    "id": "2026-10-05T12:26:11-04:00",
     "vehicleId": "mache-2023",
-    "startTime": "2026-10-07T07:25:01-04:00",
+    "startTime": "2026-10-05T12:26:11-04:00",
     "endTime": "2026-10-07T15:10:21-04:00",
     "sessionIds": [
+      "2026-10-05T12:26:11-04:00",
       "2026-10-07T07:25:01-04:00"
     ],
-    "sessionCount": 1,
-    "energyKwh": 48.8601,
-    "costUsd": 10.26,
+    "sessionCount": 2,
+    "energyKwh": 81.0121,
+    "costUsd": 17.18,
     "miles": 187.5,
-    "miPerKwh": 3.837,
-    "centsPerMile": 5.47,
+    "miPerKwh": 2.314,
+    "centsPerMile": 9.16,
     "networks": [
       "Blink"
     ],
-    "avgTempF": 48.7,
+    "avgTempF": 52.4,
     "minTempF": 33,
-    "maxTempF": 66,
+    "maxTempF": 70,
     "tempSource": "weather",
     "isPaid": true,
     "open": false,
@@ -4908,15 +4908,14 @@
     "endTime": "2026-11-03T17:03:25-05:00",
     "sessionIds": [
       "2026-11-03T07:16:45-05:00",
-      "2026-11-03T07:16:45-05:00",
       "2026-11-03T10:50:31-05:00"
     ],
-    "sessionCount": 3,
-    "energyKwh": 69.3248,
-    "costUsd": 15.34,
+    "sessionCount": 2,
+    "energyKwh": 47.4754,
+    "costUsd": 10.48,
     "miles": 166.1,
-    "miPerKwh": 2.396,
-    "centsPerMile": 9.24,
+    "miPerKwh": 3.499,
+    "centsPerMile": 6.31,
     "networks": [
       "Blink"
     ],

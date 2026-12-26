@@ -2,11 +2,11 @@
   "generatedFrom": "EV Charging Data - EV Charging.csv",
   "vehicleId": "mache-2023",
   "counts": {
-    "sessions": 428,
+    "sessions": 427,
     "trips": 195,
     "openTrips": 0,
     "milesMissingTrips": 1,
-    "suspectTrips": 0
+    "suspectTrips": 1
   },
   "dateRange": {
     "first": "2024-02-09",
@@ -18,11 +18,11 @@
     "Electrify America"
   ],
   "totals": {
-    "energyKwh": 17200.1,
-    "costUsd": 1507.57,
+    "energyKwh": 17178.2,
+    "costUsd": 1502.71,
     "miles": 54754
   },
-  "avgMiPerKwh": 3.316,
+  "avgMiPerKwh": 3.311,
   "weather": {
     "days": 994,
     "tripsFromWeather": 177,
@@ -33,52 +33,28 @@
     "tripsChecked": 195,
     "mismatches": [
       {
-        "row": 400,
+        "row": 401,
         "kind": "energy",
-        "computed": 53.426,
-        "sheet": 32.152
+        "computed": 21.274,
+        "sheet": 53.426
       },
       {
-        "row": 400,
+        "row": 401,
         "kind": "miPerKwh",
-        "computed": 3.888,
-        "sheet": 6.459940284
+        "computed": 9.763,
+        "sheet": 3.88762026
       },
       {
         "row": 402,
         "kind": "energy",
-        "computed": 48.8601,
-        "sheet": 70.1341
+        "computed": 81.0121,
+        "sheet": 48.8601
       },
       {
         "row": 402,
         "kind": "miPerKwh",
-        "computed": 3.837,
-        "sheet": 2.673449862
-      },
-      {
-        "row": 410,
-        "kind": "energy",
-        "computed": 69.3248,
-        "sheet": 47.4754
-      },
-      {
-        "row": 410,
-        "kind": "miPerKwh",
-        "computed": 2.396,
-        "sheet": 3.49865404
-      },
-      {
-        "row": 412,
-        "kind": "energy",
-        "computed": 48.9552,
-        "sheet": 70.8046
-      },
-      {
-        "row": 412,
-        "kind": "miPerKwh",
-        "computed": 3.814,
-        "sheet": 2.63683433
+        "computed": 2.314,
+        "sheet": 3.837487029
       }
     ],
     "outOfOrderRows": [
@@ -87,12 +63,6 @@
         "time": "2026-10-05T07:35:24-04:00",
         "afterRow": 400,
         "afterTime": "2026-10-05T12:26:11-04:00"
-      },
-      {
-        "row": 411,
-        "time": "2026-11-03T07:16:45-05:00",
-        "afterRow": 410,
-        "afterTime": "2026-11-03T10:50:31-05:00"
       }
     ]
   },
